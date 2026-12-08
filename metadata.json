@@ -1,0 +1,6 @@
+{
+  "name": "ElderCare EdgeGuard AI",
+  "description": "Smart elderly-care home monitoring system with edge computing, simulated wearables, privacy-preserving cryptography, and nurse/family workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
